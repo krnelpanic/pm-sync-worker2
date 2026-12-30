@@ -1,0 +1,15 @@
+{
+  "name": "pm-sync-worker2",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "kv_namespaces": [
+    { "binding": "SYNC_KV","id": "a9afd57d1b874be0a68f56228f4b0279" }
+  ],
+  "triggers": {
+    "crons": ["* * * * *"]
+  },
+  "vars": {
+    "APP_URL": "https://charts.ct.ws/"
+  }
+}
